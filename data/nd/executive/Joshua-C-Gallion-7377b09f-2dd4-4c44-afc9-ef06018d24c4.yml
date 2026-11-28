@@ -1,0 +1,20 @@
+id: ocd-person/7377b09f-2dd4-4c44-afc9-ef06018d24c4
+name: Joshua C. Gallion
+given_name: Joshua
+family_name: Gallion
+party:
+- name: Republican
+roles:
+- start_date: '2025-01-01'
+  end_date: '2029-01-01'
+  type: auditor
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+offices:
+- classification: capitol
+  address: 600 East Boulevard Ave, 3rd Floor, Bismarck, ND 58505-0060
+  voice: 701-328-2241
+links:
+- url: https://www.nd.gov/auditor/
+sources:
+- url: https://www.nd.gov/auditor/about-joshua-c-gallion
+- url: https://www.nd.gov/auditor/

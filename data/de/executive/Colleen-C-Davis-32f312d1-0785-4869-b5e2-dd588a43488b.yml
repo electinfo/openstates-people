@@ -1,0 +1,16 @@
+id: ocd-person/32f312d1-0785-4869-b5e2-dd588a43488b
+name: Colleen C. Davis
+given_name: Colleen
+family_name: Davis
+image: https://treasurer.delaware.gov/wp-content/uploads/sites/55/2024/10/Treasurer-Davis-Head-Shot-10-24-200x300.jpeg
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-03'
+  end_date: '2027-01-05'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+links:
+- url: https://treasurer.delaware.gov/about/
+sources:
+- url: https://treasurer.delaware.gov/about/

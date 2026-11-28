@@ -9,11 +9,18 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
   district: '16'
+- start_date: '2026-08-01'
+  end_date: '2027-01-01'
+  type: comptroller
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
 links:
 - url: https://senate.texas.gov/member.php?d=16
+- url: https://comptroller.texas.gov/about/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: TXL000479
 sources:
 - url: https://senate.texas.gov/directory.php
 - url: https://senate.texas.gov/member.php?d=16
+- url: https://comptroller.texas.gov/about/bio.php
+- url: https://comptroller.texas.gov/about/

@@ -12,11 +12,16 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '47'
+- start_date: '2023-01-01'
+  end_date: '2027-01-01'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
 links:
 - url: https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=9386
 - url: https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=9386
 - url: http://www.iowasenaterepublicans.com/senators/roby-smith/
 - url: http://www.iowasenaterepublicans.com/senators/roby-smith/
+- url: https://www.iowatreasurer.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: IAL000044
@@ -26,6 +31,8 @@ sources:
 - url: https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=9386
 - url: https://www.legis.iowa.gov/legislators/legislator?ga=89&personID=9386
 - url: https://www.legis.iowa.gov/legislators/senate
+- url: https://www.iowatreasurer.gov/the-treasurers-office
+- url: https://www.iowatreasurer.gov/
 extras:
   home phone: 563.386.0179
   home address: 2036 E 48th St, Davenport, IA 52807

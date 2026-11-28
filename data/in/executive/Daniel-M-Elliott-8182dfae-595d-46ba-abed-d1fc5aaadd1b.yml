@@ -1,0 +1,16 @@
+id: ocd-person/8182dfae-595d-46ba-abed-d1fc5aaadd1b
+name: Daniel M. Elliott
+given_name: Daniel
+family_name: Elliott
+party:
+- name: Republican
+roles:
+- start_date: '2023-01-01'
+  end_date: '2027-01-01'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:in/government
+links:
+- url: https://www.in.gov/tos/
+sources:
+- url: https://www.in.gov/tos/about-the-office/about-the-treasurer/
+- url: https://www.in.gov/tos/

@@ -1,0 +1,16 @@
+id: ocd-person/206139df-2cc6-4a33-8ae9-d58c506034d1
+name: Laura M. Montoya
+given_name: Laura
+family_name: Montoya
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-01'
+  end_date: '2026-12-31'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+links:
+- url: https://www.nmsto.gov/
+sources:
+- url: https://nmsto.gov/about-the-treasurer
+- url: https://www.nmsto.gov/

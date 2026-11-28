@@ -1,0 +1,21 @@
+id: ocd-person/da614db9-21f8-4aa2-b626-df7169bdddde
+name: Erick Russell
+given_name: Erick
+family_name: Russell
+email: state.treasurer@ct.gov
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-04'
+  end_date: '2027-01-06'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+offices:
+- classification: capitol
+  address: 165 Capitol Avenue, 2nd Floor, Hartford, CT 06106
+  voice: 860-702-3000
+links:
+- url: https://portal.ct.gov/ott
+sources:
+- url: https://portal.ct.gov/ott/about-the-treasury/overview
+- url: https://portal.ct.gov/ott

@@ -7,7 +7,12 @@ image: https://www.sos.ms.gov/Content/Images/About%20Us/MSSecretaryMichaelWatson
 party:
 - name: Republican
 roles:
-- end_date: '2021-12-31'
+- start_date: '2020-01-09'
+  end_date: '2024-01-11'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+- start_date: '2024-01-11'
+  end_date: '2028-01-13'
   type: secretary of state
   jurisdiction: ocd-jurisdiction/country:us/state:ms/government
 offices:
@@ -17,7 +22,10 @@ offices:
   fax: 601-576-2545
 links:
 - url: https://www.sos.ms.gov/Pages/default.aspx
+- url: https://www.sos.ms.gov/
 ids:
   twitter: MississippiSOS
 sources:
 - url: https://www.sos.ms.gov/Pages/default.aspx
+- url: https://www.sos.ms.gov/about-us/biography
+- url: https://www.sos.ms.gov/

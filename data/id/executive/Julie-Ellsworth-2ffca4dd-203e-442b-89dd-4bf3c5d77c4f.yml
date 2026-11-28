@@ -10,8 +10,16 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:id/government
   district: '18'
+- start_date: '2023-01-02'
+  end_date: '2027-01-04'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+links:
+- url: https://sto.idaho.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: IDL000058
 sources:
 - url: http://legislature.idaho.gov/house/membership.cfm
+- url: https://sto.idaho.gov/About/Julie-A-Ellsworth-State-Treasurer
+- url: https://sto.idaho.gov/

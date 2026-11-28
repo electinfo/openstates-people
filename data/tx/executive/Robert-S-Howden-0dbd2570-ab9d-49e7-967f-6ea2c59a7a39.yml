@@ -1,0 +1,16 @@
+id: ocd-person/0dbd2570-ab9d-49e7-967f-6ea2c59a7a39
+name: Robert S. Howden
+given_name: Robert
+family_name: Howden
+party:
+- name: Republican
+roles:
+- start_date: '2026-07-18'
+  end_date: '2027-01-04'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+links:
+- url: https://gov.texas.gov/news/post/governor-abbott-appoints-howden-as-texas-secretary-of-state
+sources:
+- url: https://www.sos.state.tx.us/about/sosbio.shtml
+- url: https://gov.texas.gov/news/post/governor-abbott-appoints-howden-as-texas-secretary-of-state

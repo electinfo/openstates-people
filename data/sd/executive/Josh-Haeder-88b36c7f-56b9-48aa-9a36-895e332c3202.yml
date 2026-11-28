@@ -1,0 +1,20 @@
+id: ocd-person/88b36c7f-56b9-48aa-9a36-895e332c3202
+name: Josh Haeder
+given_name: Josh
+family_name: Haeder
+party:
+- name: Republican
+roles:
+- start_date: '2023-01-07'
+  end_date: '2027-01-02'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+offices:
+- classification: capitol
+  address: 500 E Capitol Ave., Ste 212, Pierre, SD 57501
+  voice: 605-773-3378
+links:
+- url: https://sdtreasurer.gov/
+sources:
+- url: https://sdtreasurer.gov/about/our-team/
+- url: https://sdtreasurer.gov/

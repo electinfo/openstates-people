@@ -1,0 +1,21 @@
+id: ocd-person/bbcabb6b-dd8e-4add-a380-3d8b0feb99af
+name: Mark H. Metcalf
+given_name: Mark
+family_name: Metcalf
+image: https://treasury.ky.gov/PublishingImages/Pages/index/Treasurer%20Headshot.JPG
+party:
+- name: Republican
+roles:
+- start_date: '2024-01-01'
+  end_date: '2028-01-03'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+offices:
+- classification: capitol
+  address: 1050 US Highway 127 South, Suite 100, Frankfort, KY 40601
+  voice: 502-564-4722
+links:
+- url: https://treasury.ky.gov/
+sources:
+- url: https://treasury.ky.gov/about/Pages/biography.aspx
+- url: https://treasury.ky.gov/

@@ -1,0 +1,21 @@
+id: ocd-person/96f39138-3137-44a9-a86f-91b01865e623
+name: Stacy Garrity
+given_name: Stacy
+family_name: Garrity
+image: https://www.patreasury.gov/img/treasurer/Treasurer-Garrity-Portrait.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2025-01-21'
+  end_date: '2029-01-16'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+offices:
+- classification: capitol
+  address: 129 Finance Building, Harrisburg, PA 17120
+  voice: 717-787-2465
+links:
+- url: https://www.patreasury.gov/
+sources:
+- url: https://www.patreasury.gov/treasurer/
+- url: https://www.patreasury.gov/

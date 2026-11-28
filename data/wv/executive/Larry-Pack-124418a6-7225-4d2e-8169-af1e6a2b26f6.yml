@@ -12,15 +12,22 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wv/government
   district: '35'
+- start_date: '2025-01-03'
+  end_date: '2029-01-15'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:wv/government
 links:
 - url: http://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Pack%2C+L.
 - url: http://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pack,%20L.
   note: homepage
+- url: https://wvtreasury.gov/
 other_names:
 - name: Pack, L.
 sources:
 - url: http://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Pack%2C+L.
 - url: http://www.wvlegislature.gov/House/roster.cfm
 - url: http://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pack,%20L.
+- url: https://wvtreasury.gov/About/Meet-the-Treasurer
+- url: https://wvtreasury.gov/
 extras:
   title: Assistant Majority Whip

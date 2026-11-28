@@ -10,10 +10,17 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wa/government
   district: '30'
+- start_date: '2025-01-13'
+  end_date: '2029-01-08'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
 links:
 - url: http://www.leg.wa.gov/house/representatives/Pages/default.aspx
+- url: https://tre.wa.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: WAL000268
 sources:
 - url: http://www.leg.wa.gov/house/representatives/Pages/default.aspx
+- url: https://tre.wa.gov/our-office/meet-mike
+- url: https://tre.wa.gov/

@@ -1,0 +1,20 @@
+id: ocd-person/d2cf2c31-67fd-4ebf-b9b3-27144ea66c64
+name: Rob Sand
+given_name: Rob
+family_name: Sand
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-01'
+  end_date: '2027-01-01'
+  type: auditor
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+offices:
+- classification: capitol
+  address: Room 111, State Capitol Building, Des Moines, IA 50319
+  voice: 515-281-5834
+links:
+- url: https://www.auditor.iowa.gov/
+sources:
+- url: https://www.auditor.iowa.gov/about-us/
+- url: https://www.auditor.iowa.gov/

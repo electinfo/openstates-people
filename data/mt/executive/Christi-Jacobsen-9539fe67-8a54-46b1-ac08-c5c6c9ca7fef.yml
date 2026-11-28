@@ -10,6 +10,10 @@ roles:
 - end_date: '2025-01-06'
   type: secretary of state
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+- start_date: '2025-01-06'
+  end_date: '2029-01-01'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
 offices:
 - classification: capitol
   address: PO Box 202801 ; ; Helena, MT 59620-2801
@@ -19,5 +23,8 @@ links:
 - url: https://sosmt.gov
 - url: https://sos-web.paperform.co
   note: webform
+- url: https://sosmt.gov/
 sources:
 - url: https://sosmt.gov
+- url: https://sosmt.gov/secretary-of-state-christi-jacobsen-sworn-in-to-2nd-term-during-inauguration-ceremony/
+- url: https://sosmt.gov/
