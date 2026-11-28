@@ -108,15 +108,25 @@ jobs:
     - name: lint people selectively
       env:
         FULL: ${{ steps.base.outputs.full }}
+        BASE_ARGS: ${{ steps.base.outputs.base-args }}
         OS_PEOPLE_DIRECTORY: ${{ env.GITHUB_WORKSPACE }}
       run: |
+        # With a base revision, fail only on lint errors the change introduces.
+        # Errors already on the base, such as a vacancy whose vacant_until date
+        # has passed, are reported as notes and the files are still linted
+        # (see .github/scripts/lint_people_changes.py). It lints every
+        # jurisdiction when settings.yml changes, for the reason below.
+        #
         # settings.yml holds vacancies used to compute every jurisdiction's
         # expected district counts (see Validator/get_expected_districts in
         # openstates.utils.people.lint_people). It isn't under data/, so it
         # never matches the per-dir regex below - a bad vacancy entry there
         # can hide a real missing/extra-legislator error for a jurisdiction
         # whose own files didn't change. Lint everything when it changes.
-        if [[ "${FULL}" == "true" ]] || grep -qxF 'settings.yml' .github/outputs/all_changed_files.txt; then
+        if [[ -n "${BASE_ARGS}" ]]; then
+          uv run python .github/scripts/lint_people_changes.py \
+            --changed-files $(cat .github/outputs/all_changed_files.txt) ${BASE_ARGS}
+        elif [[ "${FULL}" == "true" ]] || grep -qxF 'settings.yml' .github/outputs/all_changed_files.txt; then
           echo "settings.yml changed or no base: linting all jurisdictions"
           uv run os-people lint
         else
