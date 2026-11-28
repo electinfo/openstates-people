@@ -11,8 +11,13 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:il/government
   district: '1'
+- start_date: '2023-01-09'
+  end_date: '2027-01-11'
+  type: comptroller
+  jurisdiction: ocd-jurisdiction/country:us/state:il/government
 links:
 - url: http://ilga.gov/house/Rep.asp?GA=97&MemberID=1614
+- url: https://illinoiscomptroller.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: ILL000312
@@ -27,3 +32,6 @@ other_identifiers:
 sources:
 - url: http://ilga.gov/house/default.asp?GA=97
 - url: http://ilga.gov/house/Rep.asp?GA=97&MemberID=1614
+- url: https://illinoiscomptroller.gov/about/susana-a-mendoza
+- url: https://ballotpedia.org/Susana_Mendoza
+- url: https://illinoiscomptroller.gov/

@@ -1,0 +1,21 @@
+id: ocd-person/e5607199-0313-4ad7-be91-ad8b89b39bc4
+name: Marlo Oaks
+given_name: Marlo
+family_name: Oaks
+image: https://treasurer.utah.gov/wp-content/uploads/Utah-Treasurer-Marlo-Oaks_White-Background-1-1-scaled.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2025-01-06'
+  end_date: '2029-01-01'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+offices:
+- classification: capitol
+  address: 350 N State Street, Suite 180, Salt Lake City, UT 84114-2315
+  voice: 801-538-1042
+links:
+- url: https://treasurer.utah.gov/
+sources:
+- url: https://treasurer.utah.gov/about/state-treasurer-marlo-oaks
+- url: https://treasurer.utah.gov/

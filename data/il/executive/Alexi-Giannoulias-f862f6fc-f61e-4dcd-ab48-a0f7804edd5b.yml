@@ -1,0 +1,16 @@
+id: ocd-person/f862f6fc-f61e-4dcd-ab48-a0f7804edd5b
+name: Alexi Giannoulias
+given_name: Alexi
+family_name: Giannoulias
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-09'
+  end_date: '2027-01-11'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:il/government
+links:
+- url: https://www.ilsos.gov/
+sources:
+- url: https://www.ilsos.gov/
+- url: https://ballotpedia.org/Alexi_Giannoulias

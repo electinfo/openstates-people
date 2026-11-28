@@ -1,0 +1,18 @@
+id: ocd-person/3b6bb3b9-57e4-4c9e-bb1e-14fc73303894
+name: David McRae
+given_name: David
+family_name: McRae
+image: https://treasury.ms.gov/wp-content/uploads/2020/05/mcrae_photo@2x-240x300.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2024-01-04'
+  end_date: '2028-01-06'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+links:
+- url: https://treasury.ms.gov/
+sources:
+- url: https://treasury.ms.gov/about/meet-treasurer-mcrae/
+- url: https://treasury.ms.gov/2024/01/04/sworn-in-for-second-term-as-state-treasurer/
+- url: https://treasury.ms.gov/

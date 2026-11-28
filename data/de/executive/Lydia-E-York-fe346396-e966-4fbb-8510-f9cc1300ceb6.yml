@@ -1,0 +1,16 @@
+id: ocd-person/fe346396-e966-4fbb-8510-f9cc1300ceb6
+name: Lydia E. York
+given_name: Lydia
+family_name: York
+party:
+- name: Democratic
+roles:
+- start_date: '2023-01-03'
+  end_date: '2027-01-05'
+  type: auditor
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+links:
+- url: https://auditor.delaware.gov/
+sources:
+- url: https://auditor.delaware.gov/about-the-auditor/
+- url: https://auditor.delaware.gov/

@@ -1,0 +1,20 @@
+id: ocd-person/77a7d97c-ae68-4efe-807f-686fb99d867a
+name: Mark Hammond
+given_name: Mark
+family_name: Hammond
+image: https://sos.sc.gov/sites/sos/files/Documents/Images/SAM_6321_600.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2023-01-11'
+  end_date: '2027-01-13'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+offices:
+- classification: capitol
+  address: 1205 Pendleton Street, Suite 525, Columbia, SC 29201
+links:
+- url: https://sos.sc.gov/
+sources:
+- url: https://sos.sc.gov/about-us/secretarys-biography
+- url: https://sos.sc.gov/

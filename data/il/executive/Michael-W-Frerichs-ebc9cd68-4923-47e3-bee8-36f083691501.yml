@@ -12,8 +12,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:il/government
   district: '52'
+- start_date: '2023-01-09'
+  end_date: '2027-01-11'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:il/government
 links:
 - url: http://ilga.gov/senate/Senator.asp?GA=99&MemberID=2151
+- url: https://illinoistreasurer.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: ILL000015
@@ -24,3 +29,5 @@ other_identifiers:
 sources:
 - url: http://ilga.gov/senate/default.asp?GA=99
 - url: http://ilga.gov/senate/Senator.asp?GA=99&MemberID=2151
+- url: https://illinoistreasurer.gov/home/office-of-the-treasurer/treasurer-michael-frerichs/
+- url: https://illinoistreasurer.gov/

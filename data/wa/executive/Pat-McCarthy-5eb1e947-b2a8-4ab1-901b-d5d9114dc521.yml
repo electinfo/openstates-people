@@ -1,0 +1,16 @@
+id: ocd-person/5eb1e947-b2a8-4ab1-901b-d5d9114dc521
+name: Pat McCarthy
+given_name: Pat
+family_name: McCarthy
+party:
+- name: Democratic
+roles:
+- start_date: '2025-01-15'
+  end_date: '2029-01-10'
+  type: auditor
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+links:
+- url: https://sao.wa.gov/
+sources:
+- url: https://sao.wa.gov/about-sao/state-auditor-pat-mccarthy
+- url: https://sao.wa.gov/

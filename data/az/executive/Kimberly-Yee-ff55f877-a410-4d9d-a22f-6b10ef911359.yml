@@ -10,8 +10,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:az/government
   district: '20'
+- start_date: '2023-01-02'
+  end_date: '2027-01-04'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
 links:
 - url: https://www.azleg.gov/Senate/Senate-member/?legislature=53&session=119&legislator=1793
+- url: https://www.aztreasury.gov/about
 other_identifiers:
 - scheme: legacy_openstates
   identifier: AZL000096
@@ -21,3 +26,5 @@ other_identifiers:
   identifier: AZL000238
 sources:
 - url: http://www.azleg.gov/MemberRoster/?body=S
+- url: https://www.aztreasury.gov/treasurer-kimberly-yee
+- url: https://www.aztreasury.gov/about

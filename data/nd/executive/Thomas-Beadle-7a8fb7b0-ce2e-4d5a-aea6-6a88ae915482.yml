@@ -10,9 +10,14 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
   district: '27'
+- start_date: '2025-01-01'
+  end_date: '2029-01-01'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
 links:
 - url: http://www.legis.nd.gov/assembly/65-2017/members/house/representative-thomas-beadle
 - url: http://www.legis.nd.gov/assembly/66-2019/members/house/representative-thomas-beadle
+- url: https://www.treasurer.nd.gov/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: NDL000103
@@ -23,3 +28,5 @@ other_identifiers:
 sources:
 - url: http://www.legis.nd.gov/assembly/65-2017/members/house/representative-thomas-beadle
 - url: http://www.legis.nd.gov/assembly/66-2019/members/house/representative-thomas-beadle
+- url: https://www.treasurer.nd.gov/meet-treasurer-0
+- url: https://www.treasurer.nd.gov/

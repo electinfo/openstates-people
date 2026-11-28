@@ -1,0 +1,17 @@
+id: ocd-person/7e5b20af-f251-458f-afbb-ecf99a89fe8e
+name: Vivek Malek
+given_name: Vivek
+family_name: Malek
+image: https://treasurer.mo.gov/Images/Vivek-Malek-Headshot.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2025-01-13'
+  end_date: '2029-01-08'
+  type: treasurer
+  jurisdiction: ocd-jurisdiction/country:us/state:mo/government
+links:
+- url: https://treasurer.mo.gov/
+sources:
+- url: https://treasurer.mo.gov/content/about-the-office/treasurer_vivek_malek
+- url: https://treasurer.mo.gov/

@@ -1,0 +1,21 @@
+id: ocd-person/10676df6-cc18-477e-9ab6-d8a8653b3998
+name: Brian J. Gaines
+given_name: Brian
+family_name: Gaines
+party:
+- name: Republican
+roles:
+- start_date: '2023-05-12'
+  end_date: '2027-01-13'
+  type: comptroller
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+offices:
+- classification: capitol
+  address: 1200 Senate Street, 305 Wade Hampton Office Building, Columbia, SC 29201
+  voice: 803-734-2121
+links:
+- url: https://cg.sc.gov/
+sources:
+- url: https://cg.sc.gov/about/meet-comptroller-general
+- url: https://www.scstatehouse.gov/man25/38_StateOfficers.pdf
+- url: https://cg.sc.gov/

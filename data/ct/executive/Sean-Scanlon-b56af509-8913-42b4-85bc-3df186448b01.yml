@@ -11,8 +11,13 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '98'
+- start_date: '2023-01-04'
+  end_date: '2027-01-06'
+  type: comptroller
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
 links:
 - url: https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27098%27&dist_name=Scanlon,%20Sean
+- url: https://osc.ct.gov/
 other_names:
 - name: Scanlon, Sean
 other_identifiers:
@@ -20,6 +25,8 @@ other_identifiers:
   identifier: CTL000294
 sources:
 - url: ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv
+- url: https://osc.ct.gov/about/
+- url: https://osc.ct.gov/
 extras:
   gender: Male
   committees: Finance, Revenue and Bonding (Chair); Public Health

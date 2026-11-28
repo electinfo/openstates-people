@@ -10,6 +10,10 @@ roles:
 - end_date: '2024-01-01'
   type: secretary of state
   jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+- start_date: '2024-01-01'
+  end_date: '2028-01-03'
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
 offices:
 - classification: capitol
   address: 700 Capitol Ave.; Suite 152; Frankfort, KY 40601-
@@ -19,7 +23,10 @@ links:
 - url: https://www.sos.ky.gov/Pages/default.aspx
 - url: https://www.sos.ky.gov/pages/contact.aspx
   note: webform
+- url: https://www.sos.ky.gov/
 ids:
   twitter: KYSecState
 sources:
 - url: https://www.sos.ky.gov/Pages/default.aspx
+- url: https://www.sos.ky.gov/sos-office/Pages/Biography.aspx
+- url: https://www.sos.ky.gov/
