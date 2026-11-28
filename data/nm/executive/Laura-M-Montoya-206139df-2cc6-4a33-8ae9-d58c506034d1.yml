@@ -6,11 +6,11 @@ party:
 - name: Democratic
 roles:
 - start_date: '2023-01-01'
-  end_date: '2026-12-31'
+  end_date: '2027-01-01'
   type: treasurer
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
 links:
 - url: https://www.nmsto.gov/
 sources:
-- url: https://nmsto.gov/about-the-treasurer
+- url: https://www.nmsto.gov/about
 - url: https://www.nmsto.gov/

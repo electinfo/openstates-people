@@ -7,11 +7,12 @@ party:
 - name: Republican
 roles:
 - start_date: '2024-01-04'
-  end_date: '2028-01-13'
+  end_date: '2028-01-06'
   type: treasurer
   jurisdiction: ocd-jurisdiction/country:us/state:ms/government
 links:
 - url: https://treasury.ms.gov/
 sources:
 - url: https://treasury.ms.gov/about/meet-treasurer-mcrae/
+- url: https://treasury.ms.gov/2024/01/04/sworn-in-for-second-term-as-state-treasurer/
 - url: https://treasury.ms.gov/

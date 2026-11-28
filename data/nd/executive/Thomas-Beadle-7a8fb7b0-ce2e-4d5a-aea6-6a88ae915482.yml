@@ -11,7 +11,7 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
   district: '27'
 - start_date: '2025-01-01'
-  end_date: '2028-12-31'
+  end_date: '2029-01-01'
   type: treasurer
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
 links:
